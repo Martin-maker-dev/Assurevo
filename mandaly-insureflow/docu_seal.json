@@ -1,0 +1,139 @@
+{
+    "Client": {
+        "signature_client": "signature",
+    },
+    "Agent": {
+        "numero_proposition": "cellule",
+        "retraite": {
+            "retraite_171742" : "radios button",
+            "retraite_171741"  : "radios button",
+        },
+        "code_conseil" : "int",
+        "nom" : "string",
+        "nom_inspecteur" : "string",
+        "retraite2": {
+            "retraite_171742" : "radios button",
+            "retraite_171741"   : "radios button"
+        },
+        "taux_sortie": {
+            "taux_zero" : "radios button",
+            "autre" : "radios button"
+        },
+        "taux_sortie_retraite" : "int",
+        "certificat_adhesion": {
+            "conseil": "radios button",
+            "adherent": "radios button"
+        },
+        "date_adhesion": "cellule",
+        "adherent": {
+            "sexe_adherent": {
+                "homme": "radios button",
+                "femme": "radios button",
+            },
+            "nom_adherent": "string",
+            "prenom_adherent": "string",
+            "nom_naissance_adherent": "string",
+            "date_naissance_adherent": "cellule",
+            "code_postal_naissance_adherent": "cellule",
+            "ville_naissance_adherent": "string",
+            "departement_naissance_adherent": "string",
+            "pays_naissance_adherent": "string",
+            "domicile_fiscal_adherent": {
+                "france_metropolitaine": "radios button",
+                "autre": "radios button"
+            },
+            "autre_domicile_fiscal_adherent": "string",
+            "situation_familiale_adherent": {
+                "celibataire": "radios button",
+                "marie": "radios button",
+                "pacse": "radios button",
+                "divorce": "radios button",
+                "veuf": "radios button",
+                "concubin": "radios button"
+            },
+            "profession_adherent": "string",
+            "statut_pro_adherent": {
+                "exploitant_agricole": "radios button",
+                "tns": "radios button",
+                "salarie": "radios button",
+                "fonctionnaire": "radios button"
+            },
+            "profession_autre_adherent": "string",
+            "adresse_adherent": "string",
+            "code_postal_adherent": "cellule",
+            "ville_adherent": "string",
+            "pays_adherent": "string",
+            "telephone_fixe_adherent": "cellule",
+            "telephone_portable_adherent": "cellule",
+            "email_adherent": "string",
+            "documents_presentes_adherent": {
+                "cni": "radios button",
+                "passeport": "radios button",
+                "permis": "radios button",
+                "carte_sejour": "radios button"
+            },
+        },
+        "option_rente": {
+            "rente_individuelle": "radios button",
+            "rente_reversion_totale": "radios button",
+            "rente_reversion_partielle": "radios button"
+        },
+        "personne_morale":{
+            "representer_par": "string",
+            "siret": "cellule",
+            "forme_juridique": "string",
+            "date_creation": "cellule",
+            "adresse_siege": "string",
+            "code_postal_siege": "cellule",
+            "ville_siege": "string",
+            "pays_siege": "string",
+            "nom_titulaire_moyen_paiement": "string"
+        },
+        "conjoint": {
+            "sexe_conjoint": {
+                "homme": "radios button",
+                "femme": "radios button"
+            },
+            "nom_conjoint": "string",
+            "prenom_conjoint": "string",
+            "nom_naissance_conjoint": "string",
+            "date_naissance_conjoint": "cellule",
+            "code_postal_naissance_conjoint": "cellule",
+            "ville_naissance_conjoint": "string",
+            "departement_naissance_conjoint": "string",
+            "pays_naissance_conjoint": "string",
+            "adresse_conjoint": "string",
+            "code_postal_conjoint": "cellule",
+            "ville_conjoint": "string",
+            "pays_conjoint": "string"
+        },
+        "cotisation": {
+            "montant_cotisation": "int",
+            "periodicité_cotisations": {
+                "mensuelle": "radios button",
+                "trimestrielle": "radios button",
+                "semestrielle": "radios button",
+                "annuelle": "radios button"
+            },
+            "date_echeance": "cellule",
+            "cotisation_premium": {
+                "oui": "radios button",
+                "non": "radios button"
+            },
+            "regime_fiscal": "checkbox",
+            "cotisations_deductibles": "checkbox"
+        },
+        "plan_investissement": {
+            "gestion_pilotee": "checkbox",
+            "horizon_retraite" {
+                "equilibre": "radios button",
+                "prudent": "radios button",
+                "dynamique": "radios button"
+            },
+            
+        }
+        
+
+
+    }
+}

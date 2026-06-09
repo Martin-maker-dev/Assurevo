@@ -1,0 +1,14 @@
+/// <reference types="vite/client" />
+
+interface ImportMetaEnv {
+  readonly VITE_API_URL: string;
+  readonly VITE_SUPABASE_URL: string;
+  readonly VITE_SUPABASE_PUBLISHABLE_KEY: string;
+  readonly VITE_AUTH_REDIRECT_BASE_URL?: string;
+  readonly VITE_GOOGLE_CLIENT_ID?: string;
+  readonly VITE_BYPASS_SUBSCRIPTION?: string;
+}
+
+interface Window {
+  Frill: (type: string, options: { key: string; user?: { email?: string; name?: string } }) => void;
+}

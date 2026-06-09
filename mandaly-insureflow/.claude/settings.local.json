@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find:*)",
+      "Bash(npm install:*)",
+      "Bash(nul)",
+      "Bash(supabase secrets list:*)",
+      "Bash(git checkout:*)",
+      "Bash(cat:*)",
+      "Bash(grep:*)",
+      "Bash(npm run dev:*)",
+      "Bash(supabase status:*)",
+      "Bash(supabase db push:*)",
+      "Bash(supabase db pull:*)",
+      "Bash(npx:*)",
+      "Bash(ls:*)"
+    ],
+    "deny": [],
+    "ask": []
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "supabase"
+  ]
+}

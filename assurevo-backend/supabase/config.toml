@@ -1,0 +1,55 @@
+project_id = "bfwubkiwgqzrbbjvidec"
+
+[functions.send-to-company]
+verify_jwt = true
+
+[functions.stripe-webhook]
+verify_jwt = false
+
+[functions.yousign-send-signature]
+verify_jwt = true
+
+[functions.yousign-webhook]
+verify_jwt = false
+
+[functions.docuseal-send-signature]
+verify_jwt = true
+
+[functions.docuseal-webhook]
+verify_jwt = false
+
+[functions.generate-bulletin-souscription]
+verify_jwt = true
+
+[functions.generate-devoir-conseil]
+verify_jwt = true
+
+[functions.docuseal-list-template-fields]
+verify_jwt = true
+
+[functions.docuseal-create-submission]
+verify_jwt = true
+
+[functions.docuseal-send-to-client]
+verify_jwt = true
+
+[functions.test-docuseal-api]
+verify_jwt = true
+
+[functions.create-user-with-role]
+verify_jwt = true
+
+[functions.generate-certified-bordereau]
+verify_jwt = true
+
+[functions.create-customer-portal-session]
+verify_jwt = true
+
+[functions.get-billing-overview]
+verify_jwt = true
+
+[functions.bordereau-send-signature]
+verify_jwt = true
+
+[functions.bordereau-signature-webhook]
+verify_jwt = false

@@ -1,0 +1,297 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Force dark mode permanently - Ultra refined Finary style */
+  :root {
+    color-scheme: dark;
+    
+    /* Ultra dark background - Finary style */
+    --background: 0 0% 4%;
+    --foreground: 0 0% 98%;
+    
+    /* Cards with minimal contrast */
+    --card: 0 0% 6%;
+    --card-foreground: 0 0% 98%;
+    
+    --popover: 0 0% 6%;
+    --popover-foreground: 0 0% 98%;
+    
+    /* Premium gold primary - elegant and refined */
+    --primary: 38 40% 62%;
+    --primary-foreground: 0 0% 10%;
+    --primary-glow: 38 50% 72%;
+    
+    --secondary: 0 0% 10%;
+    --secondary-foreground: 0 0% 98%;
+    
+    /* Ultra subtle muted */
+    --muted: 0 0% 8%;
+    --muted-foreground: 0 0% 60%;
+    
+    --accent: 38 40% 12%;
+    --accent-foreground: 0 0% 100%;
+    
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+    
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    
+    /* Chart colors for score visualization */
+    --chart-1: 38 40% 62%;
+    --chart-2: 38 92% 50%;
+    --chart-3: 142 71% 45%;
+    --chart-4: 197 71% 52%;
+    --chart-5: 0 72% 51%;
+    
+    /* Ultra subtle borders */
+    --border: 0 0% 12%;
+    --input: 0 0% 12%;
+    --ring: 38 40% 62%;
+    --radius: 0.75rem;
+    
+    /* Refined gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(38, 40%, 62%) 0%, hsl(45, 45%, 68%) 100%);
+    --gradient-success: linear-gradient(135deg, hsl(142, 71%, 45%) 0%, hsl(158, 64%, 52%) 100%);
+    --gradient-card: linear-gradient(145deg, rgba(255, 255, 255, 0.02) 0%, rgba(255, 255, 255, 0.005) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(38, 40%, 62%) 0%, hsl(45, 45%, 68%) 50%, hsl(35, 35%, 58%) 100%);
+    
+    /* Minimal shadows */
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.4);
+    --shadow-md: 0 2px 8px -2px rgba(0, 0, 0, 0.5);
+    --shadow-lg: 0 8px 16px -4px rgba(0, 0, 0, 0.6);
+    --shadow-glow: 0 0 30px -10px hsla(38, 40%, 62%, 0.4);
+    --shadow-glow-accent: 0 0 30px -10px hsla(38, 40%, 62%, 0.3);
+    
+    /* Sidebar - Ultra premium Finary style */
+    --sidebar-background: 0 0% 3%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 38 40% 62%;
+    --sidebar-primary-foreground: 0 0% 10%;
+    --sidebar-accent: 0 0% 7%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 0 0% 8%;
+    --sidebar-ring: 38 40% 62%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-feature-settings: "ss01", "ss02", "cv01", "cv03";
+    font-weight: 500;
+    letter-spacing: -0.01em;
+  }
+
+  /* Unified font weight system */
+  .font-light {
+    font-weight: 500 !important;
+  }
+
+  .font-normal {
+    font-weight: 500 !important;
+  }
+
+  .font-medium {
+    font-weight: 600 !important;
+  }
+
+  .font-semibold {
+    font-weight: 700 !important;
+  }
+
+  .font-bold {
+    font-weight: 700 !important;
+  }
+
+  .font-black {
+    font-weight: 900 !important;
+  }
+  
+  /* Ultra refined scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    @apply bg-muted-foreground/20 rounded-full;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-muted-foreground/30;
+  }
+}
+
+@layer components {
+  /* Ultra refined glass card - Finary style */
+  .glass-card {
+    @apply backdrop-blur-xl bg-card/40 border border-border/30;
+  }
+  
+  /* Premium gradient text */
+  .gradient-text {
+    @apply bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent;
+  }
+  
+  /* Subtle glow effect */
+  .hover-glow {
+    @apply transition-all duration-300;
+  }
+  
+  .hover-glow:hover {
+    box-shadow: var(--shadow-glow);
+    @apply border-primary/20;
+  }
+  
+  /* Refined typography - Unified font system */
+  h1 {
+    font-weight: 900;
+    letter-spacing: -0.02em;
+  }
+
+  h2 {
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  h3, h4 {
+    font-weight: 600;
+    letter-spacing: -0.02em;
+  }
+
+  h5, h6 {
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+
+  .text-display {
+    font-weight: 500;
+    letter-spacing: -0.03em;
+  }
+
+  /* Standardize text sizes with consistent font weights */
+  .text-xs, .text-sm {
+    font-weight: 500;
+  }
+
+  .text-base, .text-lg {
+    font-weight: 500;
+  }
+
+  .text-xl, .text-2xl, .text-3xl {
+    font-weight: 700;
+  }
+
+  .text-4xl, .text-5xl, .text-6xl {
+    font-weight: 900;
+  }
+
+  /* Custom markdown prose styling for AI messages */
+  .prose-invert {
+    --tw-prose-body: hsl(0 0% 92%);
+    --tw-prose-headings: hsl(0 0% 98%);
+    --tw-prose-links: hsl(38 40% 62%);
+    --tw-prose-bold: hsl(0 0% 98%);
+    --tw-prose-counters: hsl(38 40% 62%);
+    --tw-prose-bullets: hsl(38 40% 62%);
+    --tw-prose-code: hsl(0 0% 95%);
+    --tw-prose-quotes: hsl(0 0% 80%);
+  }
+
+  .prose {
+    max-width: none;
+  }
+
+  .prose :where(p):not(:where([class~="not-prose"] *)) {
+    margin-top: 0;
+    margin-bottom: 1rem;
+  }
+
+  .prose :where(p):last-child:not(:where([class~="not-prose"] *)) {
+    margin-bottom: 0;
+  }
+
+  .prose :where(ul, ol):not(:where([class~="not-prose"] *)) {
+    margin-top: 0;
+    margin-bottom: 1rem;
+  }
+
+  .prose :where(li):not(:where([class~="not-prose"] *)) {
+    margin-top: 0.25rem;
+    margin-bottom: 0.25rem;
+  }
+
+  .prose :where(code):not(:where([class~="not-prose"] *)) {
+    font-size: 0.875em;
+  }
+
+  /* Gold gradient for progress bars and accents */
+  .gold-gradient {
+    background: linear-gradient(90deg, hsl(var(--primary)) 0%, hsl(var(--primary-glow)) 100%);
+  }
+
+  /* Hide scrollbar utility */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Unified button font weights */
+  button, .btn {
+    font-weight: 600;
+  }
+
+  /* Unified input and label font weights */
+  input, textarea, select {
+    font-weight: 500;
+  }
+
+  label {
+    font-weight: 600;
+  }
+
+  /* Unified table font weights */
+  table th {
+    font-weight: 600;
+  }
+
+  table td {
+    font-weight: 500;
+  }
+
+  /* Unified badge and tag font weights */
+  .badge, [class*="badge"] {
+    font-weight: 600;
+  }
+
+  /* Unified card title font weights */
+  [class*="card-title"], .card-title {
+    font-weight: 700;
+  }
+
+  /* Unified link font weights */
+  a {
+    font-weight: 500;
+  }
+
+  a:hover {
+    font-weight: 600;
+  }
+}
